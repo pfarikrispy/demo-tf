@@ -1,0 +1,22 @@
+{
+  "name": "OpenTofu Dev Environment",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "configureZshAsDefaultShell": true
+    },
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "hashicorp.terraform",
+        "opentofu.vscode-opentofu"
+      ]
+    }
+  },
+  "remoteUser": "vscode"
+}
