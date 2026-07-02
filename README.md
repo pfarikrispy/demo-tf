@@ -6,7 +6,7 @@ Upon starting the opentofu devcontainer, I wanted to write some dummy tf code, c
 
 Here's what I did:
 
-1. run the opentofu devcontainer from ~pfarikrispy/devcontainer and open vscodium
+1. run the opentofu devcontainer from github.com/pfarikrispy/devcontainers and open vscodium
 2. in vscodium, make sample tf content:
 3. ```
    mkdir -p modules/eks
