@@ -18,5 +18,6 @@
       ]
     }
   },
-  "remoteUser": "vscode"
+  "remoteUser": "vscode",
+  "postStartCommand": "git --version && tofu --version"
 }
